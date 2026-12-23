@@ -56,7 +56,7 @@ Model performance was evaluated using:
 
 ## Research Poster
 
-The research poster provides additional details regarding the problem formulation, experimental methodology, model architectures, and quantitative results.
+The research poster provides additional details regarding the problem formulation, experimental methodology, model architectures, and quantitative results. The poster is available on my LinkedIn profile. (https://www.linkedin.com/in/adhvaitpurayil05/)
 
 ## Applications
 
